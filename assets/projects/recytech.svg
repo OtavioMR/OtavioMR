@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+  <rect width="1280" height="720" fill="#1b212a"/>
+  <rect x="40" y="40" width="1200" height="640" rx="12" fill="none" stroke="#2f3742" stroke-width="2"/>
+  <circle cx="76" cy="76" r="7" fill="#3a434f"/><circle cx="100" cy="76" r="7" fill="#3a434f"/><circle cx="124" cy="76" r="7" fill="#3a434f"/>
+  <text x="640" y="350" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="44" fill="#e6edf3">RecyTech</text>
+  <text x="640" y="405" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="22" fill="#8b949e">assets/projects/recytech · print pendente (1280×720)</text>
+</svg>
