@@ -1,81 +1,80 @@
-# Otávio Monteiro Rodrigues
+# Portfólio
 
-<!-- Intro -->
+<!-- Intro  -->
 <h3 align="center">
-  <samp>&gt; Desenvolvedor de Software · Backend &amp; Full Stack</samp>
+  <samp>&gt; Olá! Eu sou o Otávio, desenvolvedor Backend &amp; Full Stack brasileiro</samp>
 </h3>
 
 <p align="center">
-  <a href="https://otaviomr.github.io/OtavioMR/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-otaviomr.github.io-24292f?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
+  <a href="https://otaviomr.github.io/OtavioMR/" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-7F3FBF?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio" />
   </a>
   <a href="https://www.linkedin.com/in/ot%C3%A1vio-monteiro-465559252" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-24292f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:otavio.monteiro.rodrigues@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-24292f?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+  <a href="https://github.com/OtavioMR" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <a href="https://otaviomr.github.io/OtavioMR/assets/cv/Curriculo-Otavio-Monteiro.pdf">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-24292f?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo PDF" />
+    <img src="https://img.shields.io/badge/Curr%C3%ADculo-PDF-F85D7F?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Currículo PDF" />
   </a>
 </p>
 <br />
 
 <!-- About Section -->
-## Sobre mim
-
-- 💼 &emsp; Desenvolvedor (PJ) no **LASSu, Laboratório de Sustentabilidade da Poli USP**: infraestrutura web (WordPress + Docker) e experiências 3D (Museu Virtual em Unity)
-- 🎓 &emsp; Desenvolvimento de Software Multiplataforma na **FATEC Cotia**
-- 🛠️ &emsp; Foco em APIs e backend: modelagem, regras de negócio, autenticação, documentação (Swagger / REST)
-- 📫 &emsp; otavio.monteiro.rodrigues@gmail.com · disponível para vagas e projetos freelance/PJ
-
-## GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=OtavioMR&hide_border=true&background=0d1117&ring=5fb3a1&fire=5fb3a1&currStreakLabel=e6edf3&currStreakNum=e6edf3&sideLabels=8b949e&sideNums=e6edf3&dates=8b949e" />
-    <img alt="Streak e contribuições" src="https://streak-stats.demolab.com/?user=OtavioMR&hide_border=true&background=ffffff&ring=1f7a6c&fire=1f7a6c&currStreakLabel=1b1f24&currStreakNum=1b1f24&sideLabels=57606a&sideNums=1b1f24&dates=57606a" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioMR&theme=github_dark" />
-    <img alt="Detalhes do perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioMR&theme=github" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=OtavioMR&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e&icon_color=5fb3a1" />
-    <img height="170" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=OtavioMR&show_icons=true&count_private=true&hide_border=true&bg_color=ffffff&title_color=1b1f24&text_color=57606a&icon_color=1f7a6c" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioMR&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=e6edf3&text_color=8b949e" />
-    <img height="170" alt="Linguagens" src="https://github-readme-stats.vercel.app/api/top-langs/?username=OtavioMR&layout=compact&langs_count=8&hide_border=true&bg_color=ffffff&title_color=1b1f24&text_color=57606a" />
-  </picture>
-</p>
-
-## Stack
+# Sobre mim
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-30363d?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/NestJS-30363d?style=flat-square&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Fastify-30363d?style=flat-square&logo=fastify&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-30363d?style=flat-square&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%23-30363d?style=flat-square&logo=dotnet&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-30363d?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-30363d?style=flat-square&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-30363d?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-30363d?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-30363d?style=flat-square&logo=prisma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Unity-30363d?style=flat-square&logo=unity&logoColor=white" />
+
+✌️ &emsp; Desenvolvedor (PJ) no **LASSu, Laboratório de Sustentabilidade da Poli USP**: WordPress + Docker e Museu Virtual em Unity <br/><br/>
+🎓 &emsp; Desenvolvimento de Software Multiplataforma na **FATEC Cotia** <br/><br/>
+❤️ &emsp; Foco em APIs e backend: modelagem, regras de negócio, autenticação e documentação <br/><br/>
+📧 &emsp; Email: otavio.monteiro.rodrigues@gmail.com <br/><br/>
+💬 &emsp; Saiba mais <a href="https://otaviomr.github.io/OtavioMR/" target="_blank">acessando meu portfólio!</a>
+
 </p>
 
-## Projetos em destaque
+<p align="center">
+  <a href="https://github.com/OtavioMR">
+    <img src="https://streak-stats.demolab.com/?user=OtavioMR&theme=radical&border=7F3FBF&background=0D1117" alt="GitHub streak"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OtavioMR">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioMR&theme=radical" alt="Detalhes do perfil"/>
+  </a>
+</p>
+
+<a>
+  <a href="https://github.com/OtavioMR"><img alt="GitHub Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=OtavioMR&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
+  <a href="https://github.com/OtavioMR"><img alt="Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=OtavioMR&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
+  <br/>
+</a>
+
+# Stack
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" />
+</p>
+
+# Projetos em destaque
 
 | | Projeto | Links |
 |---|---|---|
