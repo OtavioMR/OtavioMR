@@ -80,13 +80,19 @@
     a.appendChild(fig);
 
     a.appendChild(el('p', 'context', p.context));
-    a.appendChild(el('h3', null, p.title));
+    var h3 = el('h3');
+    var cl = el('a', 'card-link', p.title);
+    cl.href = 'project.html#' + encodeURIComponent(p.id);
+    h3.appendChild(cl);
+    a.appendChild(h3);
     a.appendChild(el('p', 'role', p.role));
-    a.appendChild(el('p', 'summary', p.summary));
+    a.appendChild(el('p', 'summary', p.short || p.summary));
 
     var tags = el('ul', 'tags');
     (p.tags || []).forEach(function (t) { tags.appendChild(el('li', 'tag', t)); });
     a.appendChild(tags);
+
+    a.appendChild(el('p', 'more', 'Ver detalhes →'));
 
     var links = el('div', 'links');
     (p.links || []).forEach(function (l) {
@@ -112,6 +118,63 @@
   }
   renderProjects(window.PROJECTS);
 
+  /* ---------- Página do projeto ---------- */
+  function renderDetail(list) {
+    var box = document.getElementById('project-detail');
+    if (!box || !list) return;
+    var id = decodeURIComponent(location.hash.slice(1)) || new URLSearchParams(location.search).get('id');
+    var p = list.filter(function (x) { return x.id === id; })[0];
+    if (!p) {
+      box.appendChild(el('h1', null, 'Projeto não encontrado'));
+      return;
+    }
+    document.title = p.title + ' · Otávio Monteiro Rodrigues';
+    box.appendChild(el('h1', null, p.title));
+    box.appendChild(el('p', 'context', p.context));
+    box.appendChild(el('p', 'role', p.role));
+
+    var hero = el('div', 'project-hero');
+    var img = document.createElement('img');
+    img.src = p.image;
+    img.alt = p.imageAlt || p.title;
+    img.width = 1280;
+    img.height = 720;
+    img.onerror = function () { hero.replaceChild(el('div', 'img-fallback', p.title), img); };
+    hero.appendChild(img);
+    box.appendChild(hero);
+
+    var body = el('div', 'project-body');
+    var main = el('div');
+    main.appendChild(el('h2', null, 'Sobre o projeto'));
+    main.appendChild(el('p', null, p.description || p.short));
+    if (p.highlights && p.highlights.length) {
+      main.appendChild(el('h2', null, 'O que foi feito'));
+      var ul = el('ul', 'checklist');
+      p.highlights.forEach(function (h) { ul.appendChild(el('li', null, h)); });
+      main.appendChild(ul);
+    }
+    body.appendChild(main);
+
+    var side = el('aside', 'side');
+    side.appendChild(el('h2', null, 'Tecnologias'));
+    var tags = el('ul', 'tags');
+    (p.tags || []).forEach(function (t) { tags.appendChild(el('li', 'tag', t)); });
+    side.appendChild(tags);
+    side.appendChild(el('h2', null, 'Links'));
+    var sl = el('div', 'side-links');
+    (p.links || []).forEach(function (l) {
+      var a = el('a');
+      a.href = l.url; a.target = '_blank'; a.rel = 'noopener';
+      a.appendChild(icon(l.kind === 'repo' ? 'repo' : 'external'));
+      a.appendChild(document.createTextNode(l.label));
+      sl.appendChild(a);
+    });
+    side.appendChild(sl);
+    body.appendChild(side);
+    box.appendChild(body);
+  }
+  renderDetail(window.PROJECTS);
+
   /* ---------- Rodapé ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
@@ -119,7 +182,7 @@
   /* ---------- Nav ativa ---------- */
   var links = document.querySelectorAll('.site-header nav a');
   var map = {};
-  links.forEach(function (a) { map[a.getAttribute('href').slice(1)] = a; });
+  links.forEach(function (a) { var h = a.getAttribute('href'); if (h.charAt(0) === '#') map[h.slice(1)] = a; });
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {

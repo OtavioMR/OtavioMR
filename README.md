@@ -45,16 +45,12 @@
 
 <p align="center">
   <a href="https://github.com/OtavioMR">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OtavioMR&theme=radical" alt="Detalhes do perfil"/>
+    <img height="192px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=OtavioMR&theme=radical" alt="GitHub Stats"/>
+  </a>
+  <a href="https://github.com/OtavioMR">
+    <img height="192px" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=OtavioMR&theme=radical" alt="Linguagens por repositório"/>
   </a>
 </p>
-
-<a>
-  <a href="https://github.com/OtavioMR"><img alt="GitHub Stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=OtavioMR&show_icons=true&count_private=true&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <a href="https://github.com/OtavioMR"><img alt="Top Languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=OtavioMR&langs_count=8&layout=compact&theme=react&border_color=7F3FBF&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866" height="192px" width="49.5%"/></a>
-  <br/>
-</a>
-
 # Stack
 
 <p>
